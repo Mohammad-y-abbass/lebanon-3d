@@ -26,3 +26,6 @@ public/textures/
 # Blender backups and the kit contact sheet (pnpm kit --render)
 *.blend1
 public/models/kit/sheet/
+
+# Cloudflare Wrangler temp files
+.wrangler/
