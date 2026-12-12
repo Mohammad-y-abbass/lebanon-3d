@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "lebanon-3d-dev", "runtimeExecutable": "pnpm", "runtimeArgs": ["dev"], "port": 5173 },
+    { "name": "lebanon-3d-preview", "runtimeExecutable": "pnpm", "runtimeArgs": ["preview", "--port", "4173", "--strictPort"], "port": 4173 }
+  ]
+}

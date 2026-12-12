@@ -1,0 +1,28 @@
+# Dependencies and build output
+node_modules
+dist
+
+# Local secrets (copy .env.example to .env.local)
+.env
+*.local
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+*.log
+
+# Python
+__pycache__/
+.venv/
+
+# Downloaded and generated data (rebuild with: pnpm data)
+data/raw/
+public/data/
+public/textures/
+
+# Blender backups and the kit contact sheet (pnpm kit --render)
+*.blend1
+public/models/kit/sheet/

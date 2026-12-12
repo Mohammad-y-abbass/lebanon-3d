@@ -1,0 +1,31 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #c9cfd2;
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Noto Sans Arabic', sans-serif;
+  color: #f3f1ec;
+}
+#app canvas { display: block; }
+
+/* #loading: the loading screen, styled in src/loader.js */
+
+.panel {
+  position: fixed;
+  background: rgba(20, 22, 24, 0.72);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+.small { font-size: 12px; line-height: 1.5; }
+
+
+/* Mini map (src/minimap.js): round, bottom left; M for the big map */
+#minimap {
+  position: fixed; left: 18px; bottom: 18px; width: 230px; height: 230px; z-index: 20; pointer-events: none;
+  border-radius: 50%; border: 3px solid rgba(15, 18, 22, 0.85); box-shadow: 0 3px 14px rgba(0, 0, 0, 0.5);
+}
+#minimap.big {
+  left: 50%; top: 50%; bottom: auto; transform: translate(-50%, -50%);
+  width: min(86vh, 86vw); height: min(86vh, 86vw); border-radius: 14px;
+}

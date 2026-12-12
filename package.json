@@ -1,0 +1,43 @@
+{
+  "name": "lebanon-3d",
+  "version": "0.1.0",
+  "description": "All of Lebanon in the browser: fly a Cessna or walk the streets of a 3D country built from open data with Three.js.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "threejs",
+    "webgl",
+    "lebanon",
+    "3d-map",
+    "openstreetmap",
+    "flight-simulator",
+    "procedural-city"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "pnpm lb:terrain && pnpm lb:pbf && pnpm lb:blocks && pnpm lb:airports-raw && pnpm lb:build && pnpm lb:map && pnpm data:textures",
+    "lb:terrain": "node pipeline/country.mjs fetch-terrain",
+    "lb:pbf": "node pipeline/fetch-pbf.mjs",
+    "lb:blocks": "python3 pipeline/pbf_to_blocks.py data/raw/lb/lebanon.osm.pbf",
+    "lb:osm": "node pipeline/country.mjs fetch-osm",
+    "lb:airports-raw": "python3 pipeline/airports.py data/raw/lb/lebanon.osm.pbf",
+    "lb:build": "node pipeline/country.mjs build",
+    "lb:airports": "pnpm lb:airports-raw && node pipeline/country.mjs airports",
+    "lb:map": "python3 pipeline/map.py data/raw/lb/lebanon.osm.pbf",
+    "data:textures": "node pipeline/fetch-textures.mjs",
+    "kit": "blender --background --factory-startup --python blender/kit.py --"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "packageManager": "pnpm@12.18.0"
+}

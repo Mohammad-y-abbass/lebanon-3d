@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "reveal": 0.22,
+ "materials": {
+  "frame": 0,
+  "glass": 1,
+  "sill": 2,
+  "shutter": 3,
+  "metal": 4,
+  "railing": 5,
+  "plastic": 6,
+  "dark": 7,
+  "fabric": 8,
+  "paint": 9,
+  "lamp": 10,
+  "taillight": 11
+ },
+ "pieces": {
+  "ac_unit": {
+   "nominal": [
+    0.8,
+    0.6
+   ],
+   "hi": {
+    "offset": 0,
+    "vertices": 1428,
+    "triangles": 476
+   },
+   "lo": {
+    "offset": 39984,
+    "vertices": 480,
+    "triangles": 160
+   }
+  },
+  "awning": {
+   "nominal": [
+    1.0,
+    0.9
+   ],
+   "hi": {
+    "offset": 53424,
+    "vertices": 48,
+    "triangles": 16
+   },
+   "lo": {
+    "offset": 54768,
+    "vertices": 48,
+    "triangles": 16
+   }
+  },
+  "balcony_awning": {
+   "nominal": [
+    3.0,
+    1.6
+   ],
+   "hi": {
+    "offset": 56112,
+    "vertices": 150,
+    "triangles": 50
+   },
+   "lo": {
+    "offset": 60312,
+    "vertices": 150,
+    "triangles": 50
+   }
+  },
+  "car_hatch": {
+   "nominal": [
+    1.0,
+    1.0
+   ],
+   "hi": {
+    "offset": 64512,
+    "vertices": 1530,
+    "triangles": 510
+   },
+   "lo": {
+    "offset": 107352,
+    "vertices": 762,
+    "triangles": 254
+   }
+  },
+  "car_sedan": {
+   "nominal": [
+    1.0,
+    1.0
+   ],
+   "hi": {
+    "offset": 128688,
+    "vertices": 1542,
+    "triangles": 514
+   },
+   "lo": {
+    "offset": 171864,
+    "vertices": 774,
+    "triangles": 258
+   }
+  },
+  "car_van": {
+   "nominal": [
+    1.0,
+    1.0
+   ],
+   "hi": {
+    "offset": 193536,
+    "vertices": 1506,
+    "triangles": 502
+   },
+   "lo": {
+    "offset": 235704,
+    "vertices": 750,
+    "triangles": 250
+   }
+  },
+  "door": {
+   "nominal": [
+    1.8,
+    2.2
+   ],
+   "hi": {
+    "offset": 256704,
+    "vertices": 1866,
+    "triangles": 622
+   },
+   "lo": {
+    "offset": 308952,
+    "vertices": 534,
+    "triangles": 178
+   }
+  },
+  "door_shutter_closed": {
+   "nominal": [
+    1.8,
+    2.2
+   ],
+   "hi": {
+    "offset": 323904,
+    "vertices": 36,
+    "triangles": 12
+   },
+   "lo": {
+    "offset": 324912,
+    "vertices": 36,
+    "triangles": 12
+   }
+  },
+  "door_shutter_half": {
+   "nominal": [
+    1.8,
+    2.2
+   ],
+   "hi": {
+    "offset": 325920,
+    "vertices": 36,
+    "triangles": 12
+   },
+   "lo": {
+    "offset": 326928,
+    "vertices": 36,
+    "triangles": 12
+   }
+  },
+  "railing": {
+   "nominal": [
+    1.0,
+    1.0
+   ],
+   "hi": {
+    "offset": 327936,
+    "vertices": 306,
+    "triangles": 102
+   },
+   "lo": {
+    "offset": 336504,
+    "vertices": 186,
+    "triangles": 62
+   }
+  },
+  "street_lamp": {
+   "nominal": [
+    1.0,
+    1.0
+   ],
+   "hi": {
+    "offset": 341712,
+    "vertices": 540,
+    "triangles": 180
+   },
+   "lo": {
+    "offset": 356832,
+    "vertices": 168,
+    "triangles": 56
+   }
+  },
+  "window": {
+   "nominal": [
+    1.4,
+    1.35
+   ],
+   "hi": {
+    "offset": 361536,
+    "vertices": 1908,
+    "triangles": 636
+   },
+   "lo": {
+    "offset": 414960,
+    "vertices": 540,
+    "triangles": 180
+   }
+  },
+  "window_grille": {
+   "nominal": [
+    1.4,
+    1.35
+   ],
+   "hi": {
+    "offset": 430080,
+    "vertices": 684,
+    "triangles": 228
+   },
+   "lo": {
+    "offset": 449232,
+    "vertices": 684,
+    "triangles": 228
+   }
+  },
+  "window_shutter_closed": {
+   "nominal": [
+    1.4,
+    1.35
+   ],
+   "hi": {
+    "offset": 468384,
+    "vertices": 36,
+    "triangles": 12
+   },
+   "lo": {
+    "offset": 469392,
+    "vertices": 36,
+    "triangles": 12
+   }
+  },
+  "window_shutter_half": {
+   "nominal": [
+    1.4,
+    1.35
+   ],
+   "hi": {
+    "offset": 470400,
+    "vertices": 36,
+    "triangles": 12
+   },
+   "lo": {
+    "offset": 471408,
+    "vertices": 36,
+    "triangles": 12
+   }
+  }
+ },
+ "generatedAt": "2026-12-09T14:35:27"
+}
