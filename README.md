@@ -4,7 +4,9 @@ All of Lebanon in your browser. Fly a Cessna 172 over the whole country, from Ty
 the Beirut coast to Baalbek. Terrain, cities, roads, airports and coastline are generated from free open
 data, and satellite imagery streams in as you fly.
 
-![Flying a Cessna over Beirut in Lebanon 3D](docs/images/screenshot.png)
+**[▶ Fly it now: lebanon-3d.pages.dev](https://lebanon-3d.pages.dev)** (desktop browser, keyboard and mouse)
+
+![The Cessna over Dahye, with the Camille Chamoun Sports City stadium and the Beirut coast](docs/images/screenshot.jpg)
 
 Built with [Three.js](https://threejs.org) and [Vite](https://vite.dev). Plain JavaScript, no framework.
 
@@ -98,7 +100,15 @@ pnpm build              # static site in dist/ (includes public/data, ~400 MB)
 pnpm preview            # check it locally
 ```
 
-`dist/` is a plain static site: any static host works (Netlify, Cloudflare R2 or Pages, an S3 bucket,
+The live site runs on [Cloudflare Pages](https://pages.cloudflare.com) (free, no bandwidth limit, fits
+the ~7,900 files):
+
+```bash
+npx wrangler login
+npx wrangler pages deploy dist --project-name lebanon-3d
+```
+
+`dist/` is a plain static site, so any static host works (Netlify, Cloudflare R2 or Pages, an S3 bucket,
 nginx). For a sub-path such as GitHub Pages, build with `BASE_PATH=/lebanon-3d/ pnpm build`. Set
 `VITE_CESIUM_ION_TOKEN` in the build environment to get satellite imagery. Check your host's limits on
 total size and file count before you upload.
